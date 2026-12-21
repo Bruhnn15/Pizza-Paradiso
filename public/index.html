@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mark's Pizzeria</title>
+
+    <link rel="stylesheet" href="style.css">
+    
+</body>
+</head>
+
+<body>
+   <div class="container"> 
+        <div class="box">
+            <img src="Image/Logo.jpg" alt="Logo">
+            <nav>
+                    <k>Menu</k>
+                    <k>Book</k>
+                    <k>Om os</k>
+                    <k>Kontakt</k>
+            </nav>
+            <button class="cart-button" onclick="toggleCart()">
+                <img src="Image/Indkøbskurv.png" alt="Shopping Cart">
+                <span id="cartCount">0</span>
+            </button>
+        </div>
+    </div>
+
+    <h2>Our Pizzas</h2>
+
+    <div class="pizza">
+        <img id="pizzaImage" src="Image/Supreme_pizza.jpg" alt="Pizza">
+        <img id="pizzaImage" src="Image/pizza3.jpg" alt="Pizza">
+        <img id="pizzaImage" src="Image/pizza4.jpg" alt="Pizza">
+        
+    </div>
+    <br>
+    <h2>Pizza Paradiso</h2>
+
+    <div class="textbox">
+        <div class="text">
+            <p>Velkommen til Pizza Paradiso Bedste pizza i hele landet af Denmark. Og vi ville takke en speciale programmør som heder Mark. Uden ham kunne denn website ikke findes, lad os få det ud af vejen. Så bringer vi glæde og positive moods med den nye dubai chokolade drink inde i vores menu, men husk at også købe en af vores bussing pizza. "Af Tobyco" </p>
+        </div>
+    </div>
+
+      
+    <div class="order-menu">
+        <h2>Order Your Pizza</h2>
+        <div class= "pizza-choose">
+        <p>Choose your favourite pizza below!</p>
+        </div>
+
+     <div class="order-pizzas">
+
+        <div class="order-pizza">
+        <img src="Image/Margarita_Pizza.jpeg" alt="Margarita Pizza">
+        <h3>Margarita Pizza</h3>
+        <p>69 kr.</p>
+        <button onclick="addPizza('Margarita Pizza', 69)">Add to Cart</button>
+    </div>
+
+    <div class="order-pizza">
+        <img src="Image/pizza3.jpg" alt="Pepperoni Pizza">
+        <h3>Pepperoni Pizza</h3>
+        <p>79 kr.</p>
+        <button onclick="addPizza('Pepperoni Pizza', 79)">Add to Cart</button>
+    </div>
+
+    <div class="order-pizza">
+        <img src="Image/pizza4.jpg" alt="Pizza Paradiso">
+        <h3>Pizza Paradiso</h3>
+        <p>95 kr.</p>
+        <button onclick="addPizza('Pizza Paradiso', 95)">Add to Cart</button>
+    </div>
+
+    <div class="order-pizza">
+        <img src="Image/Supreme_pizza.jpg" alt="Supreme Pizza">
+        <h3>Supreme Pizza</h3>
+        <p>90 kr.</p>
+        <button onclick="addPizza('Supreme Pizza', 90)">Add to Cart</button>
+    </div>
+
+    <div class="order-pizza">
+        <img src="Image/meat-lovers-pizza.jpg" alt="Meat Lovers">
+        <h3>Meat lovers</h3>
+        <p>110 kr.</p>
+        <button onclick="addPizza('Meat Lovers', 110)">Add to Cart</button>
+    </div>
+
+    <div class="order-pizza">
+        <img src="Image/Kebab Pizza.jpg" alt="Kebab Pizza">
+        <h3>Kebab Pizza</h3>
+        <p>95 kr.</p>
+        <button onclick="addPizza('Kebab Pizza', 95)">Add to Cart</button>
+    </div>
+
+    <div class="order-pizza">
+        <img src="Image/Prosciutto Pizza.jpeg" alt="Prosciutto Pizza">
+        <h3>Prosciutto Pizza</h3>
+        <p>90 kr.</p>
+        <button onclick="addPizza('Prosciutto Pizza', 90)">Add to Cart</button>
+    </div>
+
+    <div class="order-pizza">
+        <img src="Image/hawaiian pizza.avif" alt="Hawaiian Pizza">
+        <h3>Hawaiian Pizza</h3>
+        <p>80 kr.</p>
+        <button onclick="addPizza('Hawaiian Pizza', 80)">Add to Cart</button>
+    </div>
+
+    <div class="order-pizza">
+        <img src="Image/Deep Dish Pizza.jpg" alt="Deep Dish Pizza">
+        <h3>Deep Dish Pizza</h3>
+        <p>100 kr.</p>
+        <button onclick="addPizza('Deep Dish Pizza', 100)">Add to Cart</button>
+    </div>
+
+    <div class="order-pizza">
+        <img src="Image/Vegetariana Pizza.jpeg" alt="Vegetariana Pizza">
+        <h3>Vegatariana Pizza</h3>
+        <p>90 kr.</p>
+        <button onclick="addPizza('Vegetariana Pizza', 90)">Add to Cart</button>
+    </div>
+
+
+    </div>
+    </div>
+
+
+    <div id="cartPopup" class="cart-popup">
+    <button class="close-cart" onclick="toggleCart()">✕</button>
+    <h2>Your Shopping Cart</h2>
+
+    <div id="orderList">Your cart is empty.</div>
+
+    <h3 id="orderTotal">Total: 0 kr.</h3>
+
+    <button onclick="Order()">Order</button>
+    </div>
+
+    
+    </div>
+ 
+
+    <div class="site-footer">
+        <div class="footer-content">
+
+        <div class="footer-contact">
+            <h3>KONTAKT</h3>
+
+            <p>
+                Hovedgaden 38<br>
+                Brabrand 8220<br>
+                Danmark
+            </p>
+
+            <p>
+                <span>📍</span>
+                <a href="https://maps.google.com/?q=Hovedgaden+38+Brabrand">
+                    Get Directions
+                </a>
+            </p>
+
+            <p>
+                <span>📞</span>
+                <a href="tel:+4581111107">+4581111107</a>
+            </p>
+
+            <p>
+                <span>✉️</span>
+                <a href="mailto:mail@pizzaparadiso.dk">
+                    mail@pizzaparadiso.dk
+                </a>
+            </p>
+
+            <h3 class="opening-title">◷ Opening Hours</h3>
+
+            <div class="opening-hours">
+                <span>Monday</span><span>16:00 - 21:00</span>
+                <span>Tuesday</span><span>16:00 - 21:00</span>
+                <span>Wednesday</span><span>16:00 - 21:00</span>
+                <span>Thursday</span><span>16:00 - 21:00</span>
+                <span>Friday</span><span>16:00 - 21:00</span>
+                <span>Saturday</span><span>16:00 - 21:00</span>
+                <span>Sunday</span><span>16:00 - 21:00</span>
+            </div>
+        </div>
+
+        <div class="footer-extra">
+            <h3>TING, DU IKKE FINDER I TOP-MENUEN</h3>
+
+            <p>
+                <a href="#" target="_blank">
+                    Fødevarestyrelsens smiley
+                </a>
+            </p>
+
+        </div>
+
+    </div>
+    </div>
+
+<footer>
+    <p>&copy; 2026 Mark's Pizzeria. All rights reserved.</p>
+</footer>
+
+</body>
+<script>
+
+let order = [];
+
+function addPizza(name, price) {
+    const pizza = order.find(item => item.name === name);
+
+    if (pizza) {
+        pizza.quantity++;
+    } else {
+        order.push({
+            name: name,
+            price: price,
+            quantity: 1
+        });
+    }
+
+    showOrder();
+}
+
+function showOrder() {
+    const list = document.getElementById("orderList");
+    const totalText = document.getElementById("orderTotal");
+    const cartCount = document.getElementById("cartCount");
+
+    list.innerHTML = "";
+
+    let total = 0;
+    let count = 0;
+
+    if (order.length === 0) {
+        list.textContent = "Your cart is empty.";
+    }
+
+    order.forEach((pizza, index) => {
+        const itemTotal = pizza.price * pizza.quantity;
+
+        total += itemTotal;
+        count += pizza.quantity;
+
+        const row = document.createElement("div");
+        row.className = "cart-item";
+
+        const description = document.createElement("span");
+        description.textContent =
+            `${pizza.name} x ${pizza.quantity} = ${itemTotal} kr.`;
+
+        
+        const add = document.createElement("button");
+        add.textContent = "+";
+        add.onclick = function () {
+            pizza.quantity++;
+            showOrder();
+        };
+
+        const remove = document.createElement("button");
+        remove.textContent = "−";
+        remove.onclick = function () {
+            pizza.quantity--;
+
+            if (pizza.quantity <= 0) {
+                order.splice(index, 1);
+            }
+
+            showOrder();
+        };
+
+        row.appendChild(description);
+        row.appendChild(add);
+        row.appendChild(remove);
+        list.appendChild(row);
+    });
+
+    totalText.textContent = `Total: ${total} kr.`;
+    cartCount.textContent = count;
+}
+
+function toggleCart() {
+    const popup = document.getElementById("cartPopup");
+
+    if (popup.style.display === "block") {
+        popup.style.display = "none";
+    } else {
+        popup.style.display = "block";
+    }
+}
+
+function Order() {
+    showOrder();
+}
+</script>
