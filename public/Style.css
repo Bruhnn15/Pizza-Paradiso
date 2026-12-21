@@ -104,7 +104,7 @@ h2 {
 .pizza img {
     border: 10px solid #ccc;
     width: 100%;
-    height: 250px;
+    height: 400px;
     object-fit: cover;
 }
 
@@ -143,6 +143,11 @@ h2 {
     padding: 30px 20px;
     background-color: #f2f2f2;
     text-align: center;
+
+}
+
+.pizza-choose{
+    font-size: 30px;
 }
 
 .order-pizzas {
